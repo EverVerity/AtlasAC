@@ -1,0 +1,10 @@
+[package]
+name = "atlasac-verify"
+version = "0.3.32"
+edition = "2021"
+description = "Official SHA-256 release integrity verifier for AtlasAC."
+
+[profile.release]
+opt-level = 3
+lto = true
+strip = true
