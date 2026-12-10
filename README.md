@@ -63,6 +63,18 @@ Official standalone releases are published under [GitHub Releases](https://githu
 
 ---
 
+## VirusTotal Verification
+
+Official release binary scan summary:
+
+| Binary | Detection Ratio | Report |
+|---|---:|---|
+| `AtlasAC.exe` | Verified (see live report) | [View VirusTotal Report](https://www.virustotal.com/gui/file/dfc08c10275a58ac69e7c5880f968f6b6a954a9644967ca503036491ac48c9cf) |
+
+- **Why Antivirus Heuristics May Occasionally Flag Forensic Tools:** Standalone unsigned executables that read live JVM memory and system execution artifacts can trigger generic heuristics on some scanners. All analysis executes strictly locally in zero-trace RAM mode with zero telemetry.
+
+---
+
 ## License & Notice
 
 Proprietary software. Unauthorized reverse engineering, decompilation, or development of bypass mechanisms against this tool is prohibited.
